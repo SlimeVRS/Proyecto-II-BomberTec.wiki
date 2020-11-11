@@ -4,7 +4,7 @@
 ### Documentación Importante:
 * Documentación Interna
 ### Descripción de BomberTec:
-* Descripción del proyecto
+* [Descripción del proyecto](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Descripci%C3%B3n-del-Proyecto)
 ### Planificación y administración del proyecto
 * Azure DevOps
 ### Diagramas Desarrollados:
