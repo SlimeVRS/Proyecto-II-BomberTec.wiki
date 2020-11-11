@@ -10,7 +10,7 @@
 ### Diagramas Desarrollados:
 * [Diagrama de clases](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Diagrama-de-Clases)
 ### Estructuras | Algoritmos desarrollados:
-* Estructuras de Datos y Algoritmos Desarrollados
+* [Estructuras de Datos y Algoritmos Desarrollados](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Estructuras-de-Datos-y-Algoritmos-Desarrollados)
 ### Problemas encontrados:
 * Lista de errores
 ### Acerca de Odissey Radio:
