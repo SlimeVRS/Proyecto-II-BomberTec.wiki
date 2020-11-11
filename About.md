@@ -1,1 +1,35 @@
-.
+---
+
+## Proyecto I | Odissey Radio | Estructuras de Datos II
+
+---
+
+![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
+
+---
+
+****Área Académica de Ingeniería en Computadores****
+
+****Programa de Licenciatura en Ingeniería en Computadores****
+
+****Curso: CE-2103****
+
+---
+
+**Profesor:**
+* Ing. Isaac Ramirez Herrea, M.SI.
+
+---
+
+**Estudiantes:**
+* Erick Madrigal Zavala 
+* Marco Rivera Serrano 2018118206
+---
+
+****Cartago, CR.****
+
+****II Semestre 2020.****
+
+---
+* Home
+---
