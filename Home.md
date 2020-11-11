@@ -1,1 +1,17 @@
-Welcome to the Proyecto-II-BomberTec wiki!
+## Proyecto II:
+### Página de Inicio:
+* [Home](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki)
+### Documentación Importante:
+* Documentación Interna
+### Descripción de BomberTec:
+* [Descripción del proyecto](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Descripci%C3%B3n-del-Proyecto)
+### Planificación y administración del proyecto
+* Azure DevOps
+### Diagramas Desarrollados:
+* [Diagrama de clases](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Diagrama-de-Clases)
+### Estructuras | Algoritmos desarrollados:
+* [Estructuras de Datos y Algoritmos Desarrollados](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Estructuras-de-Datos-y-Algoritmos-Desarrollados)
+### Problemas encontrados:
+* Lista de errores
+### Acerca de Odissey Radio:
+* [About](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/About)
