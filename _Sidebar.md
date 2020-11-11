@@ -3,7 +3,7 @@
 * Home
 ### Documentación Importante:
 * Documentación Interna
-### Descripción de Odissey Radio:
+### Descripción de BomberTec:
 * Descripción del proyecto
 ### Planificación y administración del proyecto
 * Azure DevOps
