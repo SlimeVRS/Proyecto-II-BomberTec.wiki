@@ -1,6 +1,6 @@
 ## Proyecto II:
 ### Página de Inicio:
-* Home
+* [Home](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki)
 ### Documentación Importante:
 * Documentación Interna
 ### Descripción de BomberTec:
