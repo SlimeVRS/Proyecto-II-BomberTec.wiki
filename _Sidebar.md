@@ -8,7 +8,7 @@
 ### Planificación y administración del proyecto
 * Azure DevOps
 ### Diagramas Desarrollados:
-* Diagrama de clases
+* [Diagrama de clases](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Diagrama-de-Clases)
 ### Estructuras | Algoritmos desarrollados:
 * Estructuras de Datos y Algoritmos Desarrollados
 ### Problemas encontrados:
