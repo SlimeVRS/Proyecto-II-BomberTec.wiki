@@ -14,4 +14,4 @@
 ### Problemas encontrados:
 * Lista de errores
 ### Acerca de Odissey Radio:
-* About
+* [About](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/About)
