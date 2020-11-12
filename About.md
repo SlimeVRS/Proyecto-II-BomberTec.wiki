@@ -1,6 +1,6 @@
 ---
 
-## Proyecto I | Odissey Radio | Estructuras de Datos II
+## Proyecto II | BomberTec | Estructuras de Datos II
 
 ---
 
@@ -22,6 +22,8 @@
 ---
 
 **Estudiantes:**
+* Kevin Barrantes Cerdas
+* Keyner Gomez Pana
 * Erick Madrigal Zavala 
 * Marco Rivera Serrano 2018118206
 ---
