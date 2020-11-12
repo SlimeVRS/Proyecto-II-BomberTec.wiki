@@ -6,7 +6,7 @@
 ### Descripción de BomberTec:
 * [Descripción del proyecto](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Descripci%C3%B3n-del-Proyecto)
 ### Planificación y administración del proyecto
-* Azure DevOps
+* [Azure DevOps](https://dev.azure.com/G0906/Proyecto%202%20-%20CE2103)
 ### Diagramas Desarrollados:
 * [Diagrama de clases](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Diagrama-de-Clases)
 ### Estructuras | Algoritmos desarrollados:
