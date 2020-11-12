@@ -2,7 +2,7 @@
 ### Página de Inicio:
 * [Home](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki)
 ### Documentación Importante:
-* Documentación Interna
+* [Documentación Interna](https://dev.azure.com/mazae2000/II%20BomberTec)
 ### Descripción de BomberTec:
 * [Descripción del proyecto](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Descripci%C3%B3n-del-Proyecto)
 ### Planificación y administración del proyecto
