@@ -24,7 +24,7 @@
 **Estudiantes:**
 * Kevin Barrantes Cerdas
 * Keyner Gomez Pana
-* Erick Madrigal Zavala 
+* Erick Madrigal Zavala 2018146983
 * Marco Rivera Serrano 2018118206
 ---
 
