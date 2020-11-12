@@ -33,5 +33,5 @@
 ****II Semestre 2020.****
 
 ---
-* Home
+* [Home](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki)
 ---
