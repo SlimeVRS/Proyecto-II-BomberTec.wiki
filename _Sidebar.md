@@ -13,5 +13,5 @@
 * [Estructuras de Datos y Algoritmos Desarrollados](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/Estructuras-de-Datos-y-Algoritmos-Desarrollados)
 ### Problemas encontrados:
 * [Lista de errores](https://github.com/SlimeVRS/Proyecto-II-BomberTec/projects/1)
-### Acerca de Odissey Radio:
+### Acerca de BomberTec:
 * [About](https://github.com/SlimeVRS/Proyecto-II-BomberTec/wiki/About)
