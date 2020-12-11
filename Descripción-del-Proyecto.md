@@ -1,1 +1,1 @@
-BomberTec es un juego que consiste en varios personajes atrapados en un laberitno. Los jugadores van dejando bombas para elimitar a los otros jugadores y el ganador es el último que se queda en el laberinto.
+BomberTec es un juego que consiste en varios personajes atrapados en un laberinto. Los jugadores van dejando bombas para eliminar a los otros jugadores y el ganador es el último que se queda en el laberinto.
