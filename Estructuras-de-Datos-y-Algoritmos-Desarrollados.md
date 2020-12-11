@@ -3,12 +3,15 @@
 El stack es una estructura de datos que funciona como una pila. Es decir, los datos se agregan al inicio de la estructura. Consta de tres métodos principales:
 
 ### `push()`
+
 Este método agrega un nodo al stack, siempre al inicio.
 
 ### `peek()`
+
 El peek permite obtener el primer dato del stack.
 
 ### `pop()`
+
 Este metodo obtiene el primer nodo y lo elimina del stack, disminuyendo su tamaño.
 ---
 
