@@ -13,6 +13,7 @@ El peek permite obtener el primer dato del stack.
 ### `pop()`
 
 Este metodo obtiene el primer nodo y lo elimina del stack, disminuyendo su tamaño.
+
 ---
 
 ## Pathfinding
