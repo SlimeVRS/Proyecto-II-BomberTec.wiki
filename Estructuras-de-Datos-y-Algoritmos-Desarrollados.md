@@ -26,7 +26,9 @@ Además, existe una lista abierta y una cerrada. La lista abierta contiene a tod
 ---
 
 ## Algorítmo genético
+Los algoritmos genéticos son métodos de optimización heurística que pueden utilizarse para encontrar el valor o los valores que consiguen maximizar o minimizar una función. Su funcionamiento está inspirado en la teoría evolutiva de selección natural propuesta por Darwin y Alfred Russel la cual dice que: los individuos de una población se reproducen generando nuevos descendientes, cuyas características, son combinación de las características de los progenitores (más ciertas mutaciones). De todos ellos, únicamente los mejores individuos sobreviven y pueden reproducirse de nuevo, transmitiendo así sus características a las siguientes generaciones.
 
+El algoritmo de genético utilizado es una modificiacion la cual al ser ejecutada recorre la lista de enemigos y segun los stats logra establecer una calificación(fitness) y de esta manera realiza la seleccion de los mejores tres enemigos para luego poder cruzar las probabilidades de las acciones y de esta manera poder obtener enemigos que logren tomar mejores desiciones.
 ---
 
 ## Backtracking
